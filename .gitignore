@@ -315,6 +315,17 @@ FakesAssemblies/
 .ntvs_analysis.dat
 node_modules/
 
+# Anything Decider generated output
+.next/
+.vinext/
+.wrangler/
+dist/
+coverage/
+outputs/
+work/
+.env*
+npm-debug.log*
+
 # Visual Studio 6 build log
 *.plg
 
